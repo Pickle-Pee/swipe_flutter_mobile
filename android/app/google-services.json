@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "897368931227",
+    "firebase_url": "https://swipe-23679-default-rtdb.firebaseio.com",
+    "project_id": "swipe-23679",
+    "storage_bucket": "swipe-23679.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897368931227:android:d62ae664565e0020d8bf3e",
+        "android_client_info": {
+          "package_name": "com.swipe.swipe"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "897368931227-qgq6c9p0724p09j8mqbcft4f9nd65p73.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYPmUyz3J_AJH_F0CgTW9fYVe4IQh_2J8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "897368931227-qgq6c9p0724p09j8mqbcft4f9nd65p73.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "897368931227-cr6susoq3d6pf6ejs12a9bq27qdaeqgm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.kirillka564.swipe"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
